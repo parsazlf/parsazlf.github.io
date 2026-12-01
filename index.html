@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Parsa Zolfaghari — UI/UX Designer, Frontend Developer, AI Enthusiast. Portfolio of app, web and dashboard design concepts, plus a live client website." />
+<link rel="icon" href="data:," />
+<title>Parsa Zolfaghari — UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root{
+  color-scheme: light;
+  --bg:#fafaf7;
+  --surface:#ffffff;
+  --surface-2:#f1f0eb;
+  --ink:#16161a;
+  --muted:#5f5f68;
+  --line:#e6e4de;
+  --orange:#ff6a2a;
+  --blue:#3b6fe0;
+  --purple:#7c5cff;
+  --teal:#0b3d33;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--orange);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* Header — simple, no blur, no heavy bar */
+.topbar{background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;flex:none}
+.brand-mark{font-family:"Sora",sans-serif;font-weight:800;font-size:28px;line-height:1}
+.brand-mark i{font-style:normal;color:var(--orange)}
+.brand-name{font-family:"Sora",sans-serif;font-weight:600;font-size:16px;white-space:nowrap}
+.nav{display:flex;gap:4px}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--muted);padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--ink);background:var(--surface-2)}
+.talk-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:700;font-size:14.5px;text-decoration:none}
+.talk-btn:hover{background:var(--ink);color:#fff}
+@media(max-width:760px){.nav{display:none}}
+
+/* Hero — short and light, no phones, no stage */
+.hero{padding:64px 0 8px;max-width:720px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#efeaff;color:#4b32b8;border:1px solid #ddd2ff;font-weight:700;font-size:13.5px;padding:6px 13px;border-radius:999px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--purple)}
+h1{font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(42px,6vw,64px);line-height:1.08;letter-spacing:-.02em;margin:22px 0 0}
+h1 .spark{color:var(--orange);font-size:.72em;vertical-align:.35em;margin-left:6px}
+.roles{margin:18px 0 0;font-size:17px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 10px}
+.roles .sep{color:#b8b5ac;font-weight:400}
+.hero-sub{margin:14px 0 0;max-width:52ch;font-size:17.5px;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:#e85a1e}
+.btn-blue{background:transparent;border-color:var(--blue);color:var(--blue)}
+.btn-blue:hover{background:var(--blue);color:#fff}
+.socials{display:flex;align-items:center;gap:4px;margin-top:28px}
+.socials a{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;color:var(--ink);text-decoration:none}
+.socials a:hover{background:var(--surface-2)}
+.socials svg{width:20px;height:20px}
+.socials .divider{width:1px;height:18px;background:var(--line);margin:0 6px}
+
+/* Stats — one quiet line */
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{display:flex;align-items:baseline;gap:8px}
+.stat b{font-family:"Sora",sans-serif;font-size:19px;font-weight:800}
+.stat span{font-size:14px;color:var(--muted);font-weight:600}
+
+/* Sections */
+section{padding:56px 0 0}
+.sec-head{margin-bottom:22px}
+h2{font-family:"Sora",sans-serif;font-weight:800;font-size:clamp(26px,3.6vw,34px);letter-spacing:-.015em;margin:0;line-height:1.15}
+.sec-note{color:var(--muted);font-size:15.5px;max-width:56ch;margin:8px 0 0}
+
+/* Featured */
+.featured{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.featured-media{background:#eaf2ee;display:grid;place-items:center;padding:32px 20px;min-height:280px}
+.featured-media img{width:min(76%,340px);height:auto}
+.featured-body{padding:36px 36px 32px;display:flex;flex-direction:column}
+.tag-live{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.tag-live .dot{width:7px;height:7px;border-radius:50%;background:#1db954}
+.featured-body h3{font-family:"Sora",sans-serif;font-size:28px;font-weight:800;margin:18px 0 0;line-height:1.15}
+.featured-body p{color:var(--muted);margin:12px 0 0;font-size:16px}
+.featured-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-family:"IBM Plex Mono",monospace;font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.featured-actions{margin-top:auto;padding-top:26px}
+.btn-dark{background:var(--ink);color:#fff;min-height:48px;padding:11px 20px;font-size:15px}
+.btn-dark:hover{background:#000}
+@media(max-width:820px){.featured{grid-template-columns:1fr}.featured-body{padding:28px 24px}}
+
+/* Work */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filter-btn{font-family:inherit;font-weight:700;font-size:14.5px;cursor:pointer;min-height:42px;padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
+.filter-btn:hover{color:var(--ink);border-color:var(--ink)}
+.filter-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.card-media{aspect-ratio:16/10.5;overflow:hidden;background:var(--surface-2)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-media img.pos-top{object-position:top center}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.card h3{font-family:"Sora",sans-serif;font-size:19px;font-weight:700;margin:0;line-height:1.25}
+.card-kind{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);background:#eaf0ff;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:10px}
+
+/* Experience */
+.timeline{display:grid;gap:14px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;display:grid;grid-template-columns:190px 1fr;gap:6px 28px}
+@media(max-width:720px){.job{grid-template-columns:1fr;padding:20px}}
+.job-when{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--orange);font-weight:500;padding-top:4px}
+.job h3{font-family:"Sora",sans-serif;font-size:19px;margin:0;font-weight:700}
+.job .org{color:var(--muted);font-weight:600;font-size:15px;margin-top:2px}
+.job ul{margin:10px 0 0;padding-left:19px;color:var(--muted);font-size:15.5px}
+.job ul li{margin:4px 0}
+.job ul li::marker{color:var(--orange)}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:720px){.skills-grid{grid-template-columns:1fr}}
+.skill-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+.skill-box h3{font-family:"Sora",sans-serif;font-size:16.5px;margin:0 0 14px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .chip{font-family:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--surface-2);border:none;padding:7px 13px}
+.also{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 26px}
+.also p{margin:0;color:var(--muted);font-size:15.5px}
+.also strong{color:var(--ink)}
+
+/* Background */
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){.info-grid{grid-template-columns:1fr}}
+.info-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+.info-box h3{font-family:"Sora",sans-serif;font-size:16.5px;margin:0 0 12px;font-weight:700}
+.info-box p{margin:0;color:var(--muted);font-size:15.5px}
+.info-box p+p{margin-top:8px}
+.info-box strong{color:var(--ink)}
+.lang-row{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.lang-row:last-child{border-bottom:none}
+.lang-row span:first-child{font-weight:700}
+.lang-row span:last-child{color:var(--muted);text-align:right}
+.cert-list{list-style:none;margin:0;padding:0}
+.cert-list li{padding:7px 0;border-bottom:1px dashed var(--line);color:var(--muted);font-size:15.5px}
+.cert-list li:last-child{border-bottom:none}
+.cert-list strong{color:var(--ink);display:block;font-size:15.5px}
+
+/* Contact */
+.contact{margin:56px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:44px 40px}
+.contact h2{font-size:clamp(28px,4vw,40px);max-width:20ch}
+.contact p{color:var(--muted);max-width:52ch;margin:14px 0 0;font-size:16.5px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.contact .btn{min-height:48px;padding:11px 20px;font-size:15px}
+.btn-mail{background:var(--orange);color:#fff}
+.btn-mail:hover{background:#e85a1e}
+.btn-social{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-social:hover{border-color:var(--ink)}
+.copy-note{font-size:14px;margin-top:12px;min-height:22px;font-family:"IBM Plex Mono",monospace;color:var(--muted)}
+@media(max-width:720px){.contact{padding:32px 22px}}
+
+footer{padding:32px 0 44px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{font-weight:600}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Parsa Zolfaghari — back to top">
+      <span class="brand-mark" aria-hidden="true">P<i>.</i></span>
+      <span class="brand-name">Parsa Zolfaghari</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="talk-btn" href="#contact">Let&rsquo;s Talk ↗</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+  <div class="hero">
+    <span class="badge"><span class="dot" aria-hidden="true"></span> Available for work</span>
+    <h1>I&rsquo;m Parsa<br />Zolfaghari<span class="spark" aria-hidden="true">✨</span></h1>
+    <p class="roles">UI/UX Designer <span class="sep" aria-hidden="true">·</span> Frontend Developer <span class="sep" aria-hidden="true">·</span> AI Enthusiast</p>
+    <p class="hero-sub">I design and build digital experiences that are simple, modern, and user-focused.</p>
+    <div class="hero-actions">
+      <a class="btn btn-orange" href="#work">View Projects <span aria-hidden="true">→</span></a>
+      <a class="btn btn-blue" href="#about">About Me</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/parsazlf" target="_blank" rel="noopener" aria-label="Parsa Zolfaghari on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg></a>
+      <span class="divider" aria-hidden="true"></span>
+      <a href="https://github.com/parsazlf" target="_blank" rel="noopener" aria-label="Parsa Zolfaghari on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="https://www.instagram.com/ui_parsa" target="_blank" rel="noopener" aria-label="Parsa Zolfaghari on Instagram (@ui_parsa)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></a>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="Career highlights">
+    <div class="stat"><b>2.5 yrs</b><span>Full-time IT specialist</span></div>
+    <div class="stat"><b>2 yrs</b><span>Freelance graphic design</span></div>
+    <div class="stat"><b>8</b><span>Projects &amp; concepts</span></div>
+    <div class="stat"><b>1</b><span>Live client website</span></div>
+  </div>
+
+  <section aria-labelledby="featured-title">
+    <div class="sec-head">
+      <h2 id="featured-title">Featured project</h2>
+      <p class="sec-note">Not a mockup — a real website, designed, built and live for a real business.</p>
+    </div>
+    <article class="featured">
+      <div class="featured-media"><img src="assets/cold-plasma.png" alt="The Cold Plasma Arc device — a Plasma-L cold plasma unit in its aluminium carry case" width="640" height="640" /></div>
+      <div class="featured-body">
+        <span class="tag-live"><span class="dot" aria-hidden="true"></span> Live website</span>
+        <h3>Cold Plasma Arc</h3>
+        <p>A Persian landing page for a cold plasma skin-treatment device, aimed at beauty salons and medical centres. I designed and built the whole site end to end — layout, visuals and WordPress implementation.</p>
+        <div class="featured-meta"><span class="chip">WordPress</span><span class="chip">Elementor</span><span class="chip">UI Design</span><span class="chip">Landing Page</span></div>
+        <div class="featured-actions"><a class="btn btn-dark" href="https://coldplasma-arc.com" target="_blank" rel="noopener">Visit the live site ↗</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="work" aria-labelledby="work-title">
+    <div class="sec-head">
+      <h2 id="work-title">Selected work</h2>
+      <p class="sec-note">Six UI/UX concepts across fintech, e-commerce, travel and the web.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects by type">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All work</button>
+      <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile apps</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+      <button type="button" class="filter-btn" data-filter="dashboard" aria-pressed="false">Dashboard</button>
+    </div>
+    <div class="grid" id="work-grid">
+      <article class="card" data-type="mobile">
+        <div class="card-media"><img src="assets/finance.jpg" alt="Finance app concept on a phone mockup — dark theme showing bank cards and total spendings" width="393" height="370" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Finance &amp; Banking App</h3><span class="card-kind">Mobile</span></div>
+          <p>A dark-theme banking concept: friendly onboarding (“Easily manage your expenses”), a card wallet, spending overview and a quick send-money flow.</p>
+          <div class="card-tags"><span class="chip">Fintech</span><span class="chip">Dark UI</span><span class="chip">Onboarding</span></div>
+        </div>
+      </article>
+      <article class="card" data-type="web">
+        <div class="card-media"><img src="assets/nftbaz.jpg" alt="Nftbaz.ir hero design — a dark NFT marketplace landing page with auction cards" width="1765" height="1245" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Nftbaz.ir</h3><span class="card-kind">Web</span></div>
+          <p>Hero section for a Persian NFT marketplace — live auction cards, bold typography and a wallet-connect call to action. Later hand-coded in HTML/CSS.</p>
+          <div class="card-tags"><span class="chip">Web3</span><span class="chip">Hero Design</span><span class="chip">RTL</span></div>
+        </div>
+      </article>
+      <article class="card" data-type="mobile">
+        <div class="card-media"><img class="pos-top" src="assets/farsh-doran.jpg" alt="Farsh Doran app screens — a carpet shop with product listings and a kilim product page" width="1786" height="1180" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Farsh Doran</h3><span class="card-kind">Mobile</span></div>
+          <p>A shopping app concept for a Persian carpet and kilim store — warm, craft-led visuals with category browsing, product detail and an easy checkout path.</p>
+          <div class="card-tags"><span class="chip">E-commerce</span><span class="chip">Retail</span><span class="chip">RTL</span></div>
+        </div>
+      </article>
+      <article class="card" data-type="dashboard">
+        <div class="card-media"><img src="assets/bookstore.jpg" alt="Online bookstore dashboard — book library, reading stats and a friends chat panel" width="1765" height="1070" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Bookstore &amp; E-Reader</h3><span class="card-kind">Dashboard</span></div>
+          <p>A dashboard concept for an online bookstore and e-reader: personal library, reading-goal charts, audiobook and micro-book shortcuts, and a social reading feed.</p>
+          <div class="card-tags"><span class="chip">Dashboard</span><span class="chip">Data Viz</span><span class="chip">Web App</span></div>
+        </div>
+      </article>
+      <article class="card" data-type="mobile">
+        <div class="card-media"><img class="pos-top" src="assets/scooty.jpg" alt="Scooty app screens — scooter map, QR scan to start, and scooter details" width="1760" height="1155" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Scooty</h3><span class="card-kind">Mobile</span></div>
+          <p>A scooter-rental app concept built around one idea: find a scooter on the map, scan the QR code, ride. Battery, range and price are visible before you commit.</p>
+          <div class="card-tags"><span class="chip">Mobility</span><span class="chip">Maps</span><span class="chip">QR Flow</span></div>
+        </div>
+      </article>
+      <article class="card" data-type="web">
+        <div class="card-media"><img src="assets/odyssey.jpg" alt="Odyssey tour-booking hero — mountain lake photo with a fast reservation panel" width="1753" height="1062" loading="lazy" /></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Odyssey</h3><span class="card-kind">Web</span></div>
+          <p>A hero for a tour-booking website — full-bleed outdoor photography with a fast reservation card, pricing and tour details one glance away.</p>
+          <div class="card-tags"><span class="chip">Travel</span><span class="chip">Booking</span><span class="chip">Hero Design</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-title">
+    <div class="sec-head">
+      <h2 id="exp-title">Experience</h2>
+      <p class="sec-note">Design on the surface, solid IT underneath — I understand the systems I design for.</p>
+    </div>
+    <div class="timeline">
+      <article class="job">
+        <div class="job-when">Feb 2022 — Jun 2024</div>
+        <div>
+          <h3>IT Specialist</h3>
+          <p class="org">Pishgaman Mobtaker Zomorrod Sharq Co. (NCode Studio) · Shahrood, Iran · Full-time</p>
+          <ul>
+            <li>Installed, configured and maintained software applications across the company</li>
+            <li>Troubleshot hardware and software issues and provided technical support to users</li>
+            <li>Maintained, updated and configured computer systems and IT infrastructure</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="job-when">Nov 2022 — Nov 2024</div>
+        <div>
+          <h3>Graphic Designer</h3>
+          <p class="org">Freelance · Remote</p>
+          <ul>
+            <li>Designed UI concepts and visual assets for clients and personal portfolio projects</li>
+            <li>Created two book-cover concepts for “Project Management in 40 Days” by Matina Qasemi — a mind-map style and a clean green geometric design</li>
+            <li>Worked directly with clients from brief to final delivery</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="sec-head">
+      <h2 id="skills-title">Skills &amp; tools</h2>
+      <p class="sec-note">The design tools I think in, and the technical skills behind them.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-box">
+        <h3>Design</h3>
+        <div class="chips"><span class="chip">Figma</span><span class="chip">UI/UX Design</span><span class="chip">Product Design</span><span class="chip">Wireframing</span><span class="chip">Adobe Illustrator</span><span class="chip">Adobe Photoshop</span><span class="chip">Adobe XD</span></div>
+      </div>
+      <div class="skill-box">
+        <h3>Build &amp; IT</h3>
+        <div class="chips"><span class="chip">WordPress</span><span class="chip">Elementor</span><span class="chip">HTML / CSS</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Technical Support</span><span class="chip">Troubleshooting</span></div>
+      </div>
+    </div>
+    <div class="also"><p><strong>Also in the toolbox:</strong> embedded-systems coursework with ATmega32, Proteus and CodeVisionAVR — a computer-engineering habit of thinking about how things work under the interface.</p></div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="sec-head">
+      <h2 id="about-title">Background</h2>
+      <p class="sec-note">Education, languages and the certificates behind the skills.</p>
+    </div>
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>Education</h3>
+        <p><strong>B.Sc. Computer Software Engineering</strong></p>
+        <p>Islamic Azad University — final semester. Next step: a master&rsquo;s in Computer Science &amp; Artificial Intelligence at the University of Burgundy, France.</p>
+      </div>
+      <div class="info-box">
+        <h3>Languages</h3>
+        <div class="lang-row"><span>Persian</span><span>Native</span></div>
+        <div class="lang-row"><span>English</span><span>Professional working</span></div>
+        <div class="lang-row"><span>Turkish</span><span>Limited working</span></div>
+        <div class="lang-row"><span>French</span><span>Learning — A1, heading to A2</span></div>
+      </div>
+      <div class="info-box">
+        <h3>Certificates</h3>
+        <ul class="cert-list">
+          <li><strong>Adobe Illustrator CC — Essentials</strong>Udemy · 9.5 hours · Feb 2022</li>
+          <li><strong>HTML Course</strong>SoloLearn · Jul 2021</li>
+          <li><strong>Finding Projects in Freelance</strong>16 hours · Aug 2022</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Have a project in mind? Let&rsquo;s build it.</h2>
+    <p>I&rsquo;m one message away — for freelance design work, a role on your team, or just to talk interfaces. Email is fastest; my latest designs are on Instagram and my full history is on LinkedIn.</p>
+    <div class="contact-actions">
+      <a class="btn btn-mail" href="mailto:parsa.zolfaghari1998@gmail.com">Email me</a>
+      <button type="button" class="btn btn-social" id="copy-email">Copy email address</button>
+      <a class="btn btn-social" href="https://www.linkedin.com/in/parsazlf" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-social" href="https://github.com/parsazlf" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-social" href="https://www.instagram.com/ui_parsa" target="_blank" rel="noopener">Instagram — @ui_parsa</a>
+    </div>
+    <p class="copy-note" id="copy-note" role="status" aria-live="polite"></p>
+  </div>
+
+</div>
+</main>
+
+<div class="wrap">
+  <footer>
+    <span>© 2026 Parsa Zolfaghari</span>
+    <span><a href="https://www.linkedin.com/in/parsazlf" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/parsazlf" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/ui_parsa" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:parsa.zolfaghari1998@gmail.com">Email</a></span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var buttons=Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var cards=Array.prototype.slice.call(document.querySelectorAll("#work-grid .card"));
+  buttons.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      buttons.forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false")});
+      var f=btn.getAttribute("data-filter");
+      cards.forEach(function(card){card.hidden=!(f==="all"||card.getAttribute("data-type")===f)});
+    });
+  });
+  var copyBtn=document.getElementById("copy-email");
+  var note=document.getElementById("copy-note");
+  var email="parsa.zolfaghari1998@gmail.com";
+  copyBtn.addEventListener("click",function(){
+    function done(){note.textContent="Copied: "+email}
+    function fallback(){
+      var ta=document.createElement("textarea");ta.value=email;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand("copy");done()}catch(e){note.textContent=email}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done,fallback)}else{fallback()}
+  });
+})();
+</script>
+</body>
+</html>
